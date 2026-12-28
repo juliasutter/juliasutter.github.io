@@ -34,7 +34,7 @@ window.JULIA_SITE_CONFIG = {
       "labelDe": "Winter 2027 · Mittwochabend",
       "labelEn": "Winter 2027 · Wednesday evenings",
       "status": "open",
-      "remainingPlaces": 7,
+      "remainingPlaces": 6,
       "capacity": 7,
       "registrationDeadline": "2027-01-12T21:00:00+01:00",
       "format": "online",
@@ -70,5 +70,5 @@ window.JULIA_SITE_CONFIG = {
       ]
     }
   ],
-  "dataVersion": "80e4486ec4ffddc074d7086517f87abb208ab7084d7268144b568dfa9dc3bb01"
+  "dataVersion": "88dd70a344f7f9567836f92b1bc62994b63e376692fadb5797dcd493e6a0c735"
 };
