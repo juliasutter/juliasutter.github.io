@@ -50,25 +50,25 @@ window.JULIA_SITE_CONFIG = {
       ]
     },
     {
-      "id": "starter-2027-february",
-      "labelDe": "Winter 2027 · Samstagvormittag",
-      "labelEn": "Winter 2027 · Saturday mornings",
+      "id": "starter-2027-spring",
+      "labelDe": "Frühling 2027 · Mittwochabend",
+      "labelEn": "Spring 2027 · Wednesday evenings",
       "status": "open",
       "remainingPlaces": 7,
       "capacity": 7,
-      "registrationDeadline": "2027-02-19T21:00:00+01:00",
+      "registrationDeadline": "2027-04-06T21:00:00+02:00",
       "format": "online",
-      "startTime": "09:00",
-      "endTime": "11:00",
+      "startTime": "20:00",
+      "endTime": "22:00",
       "dates": [
-        "2027-02-20",
-        "2027-02-27",
-        "2027-03-06",
-        "2027-03-13",
-        "2027-03-20",
-        "2027-03-27"
+        "2027-04-07",
+        "2027-04-14",
+        "2027-04-21",
+        "2027-04-28",
+        "2027-05-05",
+        "2027-05-12"
       ]
     }
   ],
-  "dataVersion": "1ab40a548fd3b16063b01f9d7d50cd6bf0dbea671d4c98988df40ab5da31a244"
+  "dataVersion": "80e4486ec4ffddc074d7086517f87abb208ab7084d7268144b568dfa9dc3bb01"
 };
